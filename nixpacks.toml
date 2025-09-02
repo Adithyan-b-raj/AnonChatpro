@@ -1,0 +1,11 @@
+[phases.setup]
+nixPkgs = ['nodejs', 'npm']
+
+[phases.install]
+cmd = 'npm ci --production=false'
+
+[phases.build] 
+cmd = 'node build-railway.js'
+
+[start]
+cmd = 'npm start'
